@@ -1,0 +1,12 @@
+# Ignore virtual environments
+venv/
+.venv/
+env/
+
+# Ignore PyCharm specific files
+.idea/
+__pycache__/
+
+# Ignore massive raw datasets (we only push the cleaned version)
+spotify_data.csv
+*.DS_Store
