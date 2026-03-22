@@ -4,6 +4,8 @@
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-orange.svg)
 ![Web App](https://img.shields.io/badge/Deployed-Streamlit-red.svg)
 
+**Live Demo:** [Try the Acoustic Music Recommender Here](https://music-recommender-ml-daryna-ansimova.streamlit.app)
+
 ## Project Overview
 Most music recommendation algorithms rely on what other people are listening to (collaborative filtering). This often creates a "popularity bias," where niche or newer tracks get buried simply because they haven't been discovered yet.
 
